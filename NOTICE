@@ -1,0 +1,33 @@
+NOTICE
+
+This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
+
+It includes the pretrained model "jhgan/ko-sroberta-multitask"
+by jhgan, licensed under Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0).
+
+All third-party software and models retain their original licenses.
+
+======================================================================
+Component Name                          License                  Source / Author
+======================================================================
+Python                                  PSF License              https://www.python.org
+WinPython                               MIT                      https://winpython.github.io
+langchain                               MIT                      https://github.com/langchain-ai/langchain
+langchain-community                     MIT                      https://github.com/langchain-ai/langchain
+chromadb                                Apache-2.0               https://github.com/chroma-core/chroma
+pypdf                                   BSD-3-Clause              https://github.com/py-pdf/pypdf
+sentence-transformers                   Apache-2.0               https://github.com/UKPLab/sentence-transformers
+onnxruntime                             MIT                      https://github.com/microsoft/onnxruntime
+PyMuPDF                                 AGPL-3.0                  https://pymupdf.readthedocs.io
+openai                                  MIT                      https://github.com/openai/openai-python
+jhgan/ko-sroberta-multitask (model)     CC BY-SA 4.0              https://huggingface.co/jhgan/ko-sroberta-multitask
+======================================================================
+
+Attribution for "jhgan/ko-sroberta-multitask":
+- Author: jhgan
+- Hugging Face page: https://huggingface.co/jhgan/ko-sroberta-multitask
+- License: Creative Commons Attribution–ShareAlike 4.0 International (CC BY-SA 4.0)
+- No modifications have been made to the original model.
+- License text: https://creativecommons.org/licenses/by-sa/4.0/
+
+For the full text of each license, refer to the LICENSE file or the original project repository.
